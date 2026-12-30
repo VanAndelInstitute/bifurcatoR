@@ -1,14 +1,14 @@
 #' est_pow_bin
-#' 
-#' @param   n     number of somethings
-#' @param   p     pr(event)
+#'
+#' @param   n     number of observations
+#' @param   p     probability of success
 #' @param   alpha default significance level (0.05)
-#' @param   nsim  number of simulations (20) 
+#' @param   nsim  number of simulations (20)
 #'
 #' @return        a power estimate
-#' 
+#'
 #' @importFrom stats prop.test rbinom
-#' 
+#'
 #' @export
 est_pow_bin <- function(n, p, alpha = 0.05, nsim = 20) {
   stopifnot("`n` must be an integer larger than 0" = nsim > 0)

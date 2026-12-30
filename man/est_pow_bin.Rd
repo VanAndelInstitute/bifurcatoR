@@ -7,9 +7,9 @@
 est_pow_bin(n, p, alpha = 0.05, nsim = 20)
 }
 \arguments{
-\item{n}{number of somethings}
+\item{n}{number of observations}
 
-\item{p}{pr(event)}
+\item{p}{probability of success}
 
 \item{alpha}{default significance level (0.05)}
 
